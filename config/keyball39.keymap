@@ -6,7 +6,7 @@
 #define MOUSE       5
 #define SCROLL      6
 #define SNIPE       7
-#define WEB         9
+#define WEB         8
 
 #include <behaviors/mouse_keys.dtsi>
 #include <dt-bindings/zmk/mouse.h>
@@ -203,7 +203,7 @@
 &kp Q                 &kp W        &kp F        &kp P                    &kp G                                 &kp J        &kp L  &kp U                       &kp Y                   &kp SEMI
 &MM_SelectAllAndCopy  &kp R        &kp S        &kp T                    &kp D                                 &kp H        &kp N  &kp E                       &kp I                   &kp O
 &mt LC(Z) Z           &mt LC(X) X  &mt LC(C) C  &mt LC(V) V              &mt LC(Y) B                           &kp K        &kp M  &MM_Shift_question_exclaim  &MM_Shift_period_comma  &kp SINGLE_QUOTE
-&mo 4                 &none        &none        &HT_ctrl_repeat LCTRL 0  &TD_shift_kp_sk  &lt 1 DELETE  &mo 9  &lt 4 SPACE                                                             &none
+&mo 4                 &none        &none        &HT_ctrl_repeat LCTRL 0  &TD_shift_kp_sk  &lt 1 DELETE  &mo 8  &lt 4 SPACE                                                             &none
             >;
         };
 
@@ -277,16 +277,6 @@
             >;
         };
 
-        settings_layer {
-            label = "SET";
-            bindings = <
-&kp LC(LA(DELETE))  &none  &none  &bt BT_CLR     &bt BT_SEL 0                  &none   &none              &none  &none  &sys_reset
-&none               &none  &none  &kp LC(LG(C))  &bt BT_SEL 1                  &none   &ext_power EP_TOG  &none  &none  &bootloader
-&none               &none  &none  &none          &bt BT_SEL 2                  &none   &none              &none  &none  &none
-&none               &none  &none  &trans         &trans        &trans  &trans  &trans                                   &none
-            >;
-        };
-
         Nav_Browser {
             label = "WEB";
             bindings = <
@@ -296,14 +286,24 @@
 &none  &none  &none  &trans  &trans  &trans  &trans  &trans                                                                    &none
             >;
         };
+
+        settings_layer {
+            label = "SET";
+            bindings = <
+&kp LC(LA(DELETE))  &none  &none  &bt BT_CLR     &bt BT_SEL 0                  &none   &none              &none  &none  &sys_reset
+&none               &none  &none  &kp LC(LG(C))  &bt BT_SEL 1                  &none   &ext_power EP_TOG  &none  &none  &bootloader
+&none               &none  &none  &none          &bt BT_SEL 2                  &none   &none              &none  &none  &none
+&none               &none  &none  &trans         &trans        &trans  &trans  &trans                                   &none
+            >;
+        };
     };
 
     conditional_layers {
         compatible = "zmk,conditional-layers";
 
         Settings_Layer {
-            if-layers = <1 9>;
-            then-layer = <8>;
+            if-layers = <1 8>;
+            then-layer = <9>;
         };
     };
 };
