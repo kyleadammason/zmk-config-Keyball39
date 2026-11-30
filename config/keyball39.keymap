@@ -6,7 +6,7 @@
 #define MOUSE       5
 #define SCROLL      6
 #define SNIPE       7
-#define WEB         8
+#define WEB         9
 
 #include <behaviors/mouse_keys.dtsi>
 #include <dt-bindings/zmk/mouse.h>
@@ -149,34 +149,6 @@
             bindings = <&kp LC(A) &kp LC(C) &kp RIGHT>;
             label = "SELECT_ALL_AND_COPY";
         };
-
-        Macro_FancyZones_MoveRight: Macro_FancyZones_MoveWindow {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings =
-                <&macro_press>,
-                <&kp LEFT_GUI>,
-                <&macro_tap>,
-                <&kp RIGHT>,
-                <&macro_release>,
-                <&kp LEFT_GUI>;
-
-            label = "MACRO_FANCYZONES_MOVEWINDOW";
-        };
-
-        Macro_FancyZones_MoveLeft: Macro_FancyZones_MoveLeft {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings =
-                <&macro_press>,
-                <&kp LEFT_GUI>,
-                <&macro_tap>,
-                <&kp LEFT>,
-                <&macro_release>,
-                <&kp LEFT_GUI>;
-
-            label = "MACRO_FANCYZONES_MOVELEFT";
-        };
     };
 
     combos {
@@ -229,7 +201,7 @@
 &kp Q                 &kp W        &kp F        &kp P                    &kp G                                 &kp J        &kp L  &kp U                       &kp Y                   &kp SEMI
 &MM_SelectAllAndCopy  &kp R        &kp S        &kp T                    &kp D                                 &kp H        &kp N  &kp E                       &kp I                   &kp O
 &mt LC(Z) Z           &mt LC(X) X  &mt LC(C) C  &mt LC(V) V              &mt LC(Y) B                           &kp K        &kp M  &MM_Shift_question_exclaim  &MM_Shift_period_comma  &kp SINGLE_QUOTE
-&mo 4                 &none        &none        &HT_ctrl_repeat LCTRL 0  &TD_shift_kp_sk  &lt 1 DELETE  &mo WEB  &lt 3 SPACE                                                             &none
+&mo 4                 &none        &none        &HT_ctrl_repeat LCTRL 0  &TD_shift_kp_sk  &lt 1 DELETE  &mo 8  &lt 9 SPACE                                                             &none
             >;
         };
 
@@ -277,7 +249,7 @@
             label = "MOUSE";
             bindings = <
 &none            &none            &HoldZoom        &kp LG(TAB)  &none                      &none      &kp LG(TAB)  &HoldZoom        &none                    &none
-&none            &mkp RCLK        &MT_MOvsTOG 5 5  &mkp LCLK    &mkp MCLK                  &mkp MCLK  &mkp LCLK    &MT_MOvsTOG 5 5  &mkp RCLK                &none
+&none            &mkp RCLK        &MT_MOvsTOG 6 6  &mkp LCLK    &mkp MCLK                  &mkp MCLK  &mkp LCLK    &MT_MOvsTOG 6 6  &mkp RCLK                &none
 &kp LC(Z)        &kp LC(X)        &kp LC(C)        &kp LC(V)    &kp LC(Y)                  &none      &mkp MB4     &mkp MB5         &MT_MOvsTOG SNIPE SNIPE  &none
 &trans           &none            &none            &trans       &trans     &trans  &trans  &trans                                                            &none
             >;
@@ -287,7 +259,7 @@
             label = "SCROLL";
             bindings = <
 &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &tog 5  &trans  &trans                  &trans  &trans  &tog 5  &trans  &trans
+&trans  &trans  &tog 6  &trans  &trans                  &trans  &trans  &tog 6  &trans  &trans
 &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans                          &trans
             >;
@@ -298,7 +270,7 @@
             bindings = <
 &trans  &trans  &trans  &trans    &trans                  &trans  &trans    &trans  &trans  &trans
 &trans  &trans  &trans  &mkp MB1  &trans                  &trans  &mkp MB1  &trans  &trans  &trans
-&trans  &trans  &trans  &trans    &trans                  &trans  &trans    &trans  &tog 6  &trans
+&trans  &trans  &trans  &trans    &trans                  &trans  &trans    &trans  &tog 7  &trans
 &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans                            &trans
             >;
         };
@@ -328,7 +300,7 @@
 
         Settings_Layer {
             if-layers = <1 2>;
-            then-layer = <7>;
+            then-layer = <9>;
         };
     };
 };
