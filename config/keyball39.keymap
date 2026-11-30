@@ -302,7 +302,7 @@
         compatible = "zmk,conditional-layers";
 
         Settings_Layer {
-            if-layers = <1 2>;
+            if-layers = <1 9>;
             then-layer = <8>;
         };
     };
