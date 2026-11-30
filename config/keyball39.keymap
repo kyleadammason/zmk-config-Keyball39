@@ -103,7 +103,7 @@
 
             #binding-cells = <2>;
             flavor = "tap-preferred";
-            tapping-term-ms = <500>;}
+            tapping-term-ms = <500>;
         };
 
         TD_shift_kp_sk: TD_shift_kp_sk {
