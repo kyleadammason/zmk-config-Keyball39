@@ -1,10 +1,10 @@
-#define DEFAULT 0
-#define NUM     1
-#define SYM     2
-#define FUN     3
-#define MOUSE   4
-#define SCROLL  5
-#define SNIPE   6
+#define DEFAULT     0
+#define SYM_NUM     1
+#define SYM         2
+#define FUN         3
+#define MOUSE       4
+#define SCROLL      5
+#define SNIPE       6
 
 #include <behaviors/mouse_keys.dtsi>
 #include <dt-bindings/zmk/mouse.h>
@@ -245,7 +245,17 @@
 &kp Q                 &kp W        &kp F        &kp P                    &kp G                                 &kp J        &kp L  &kp U                       &kp Y                   &kp SEMI
 &MM_SelectAllAndCopy  &kp R        &kp S        &kp T                    &kp D                                 &kp H        &kp N  &kp E                       &kp I                   &kp O
 &mt LC(Z) Z           &mt LC(X) X  &mt LC(C) C  &mt LC(V) V              &mt LC(Y) B                           &kp K        &kp M  &MM_Shift_question_exclaim  &MM_Shift_period_comma  &kp SINGLE_QUOTE
-&mo 4                 &none        &none        &HT_ctrl_repeat LCTRL 0  &TD_shift_kp_sk  &lt 1 DELETE  &mo 2  &lt 3 SPACE                                                             &none
+&mo 4                 &none        &none        &HT_ctrl_repeat LCTRL 0  &TD_shift_kp_sk  &lt 1 DELETE  &mo WEB  &lt 3 SPACE                                                             &none
+            >;
+        };
+
+        symbol_number_layer {
+            label = "SYM_NUM";
+            bindings = <
+&mt TILDE GRAVE         &kp PIPE        &mt GREATER_THAN LESS_THAN    &mt RBRC LBRC    &kp LS(LA(LC(C)))        &kp ASTERISK           &mt LS(NUMBER_7) NUMBER_7  &mt LS(NUMBER_8) NUMBER_8  &mt LS(NUMBER_9) NUMBER_9  &mt UNDER MINUS
+&sk LEFT_SHIFT          &sk LEFT_ALT    &sk LEFT_GUI                  &sk RCTRL        &kp DOLLAR               &kp PERIOD             &mt LS(NUMBER_4) NUMBER_4  &mt LS(NUMBER_5) NUMBER_5  &mt LS(NUMBER_6) NUMBER_6  &mt LS(NUMBER_0) NUMBER_0
+&kp LA(LC(LS(LGUI)))    &none           &mt RBKT LBKT                 &mt RPAR LPAR    &kp EQUAL                &mt BACKSLASH SLASH    &mt LS(NUMBER_1) NUMBER_1  &mt LS(NUMBER_2) NUMBER_2  &mt LS(NUMBER_3) NUMBER_3  &kp PLUS
+&trans                  &none           &none                         &trans           &trans     &trans        &trans                 &trans                                                                           &none
             >;
         };
 
@@ -282,10 +292,10 @@
         mouse_layer {
             label = "MOUSE";
             bindings = <
-&none            &none            &HoldZoom        &kp LG(TAB)  &none                      &none      &kp LG(TAB)  &HoldZoom        &none            &none
-&none            &mkp RCLK        &MT_MOvsTOG 5 5  &mkp LCLK    &mkp MCLK                  &mkp MCLK  &mkp LCLK    &MT_MOvsTOG 5 5  &mkp RCLK        &none
+&none            &none            &HoldZoom        &kp LG(TAB)  &none                      &none      &kp LG(TAB)  &HoldZoom        &none                    &none
+&none            &mkp RCLK        &MT_MOvsTOG 5 5  &mkp LCLK    &mkp MCLK                  &mkp MCLK  &mkp LCLK    &MT_MOvsTOG 5 5  &mkp RCLK                &none
 &kp LC(Z)        &kp LC(X)        &kp LC(C)        &kp LC(V)    &kp LC(Y)                  &none      &mkp MB4     &mkp MB5         &MT_MOvsTOG SNIPE SNIPE  &none
-&trans           &none            &none            &trans       &trans     &trans  &trans  &trans                                                    &none
+&trans           &none            &none            &trans       &trans     &trans  &trans  &trans                                                            &none
             >;
         };
 
@@ -305,7 +315,7 @@
 &trans  &trans  &trans  &trans    &trans                  &trans  &trans    &trans  &trans  &trans
 &trans  &trans  &trans  &mkp MB1  &trans                  &trans  &mkp MB1  &trans  &trans  &trans
 &trans  &trans  &trans  &trans    &trans                  &trans  &trans    &trans  &tog 6  &trans
-&trans  &trans      &trans  &trans    &trans  &trans  &trans  &trans                             &trans
+&trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans                            &trans
             >;
         };
 
@@ -320,6 +330,7 @@
         };
 
         Nav_Browser {
+            label = "WEB";
             bindings = <
 &none  &none  &none  &none   &none                   &kp LS(LC(T))  &mt LC(LS(K)) LC(T)  &kp LS(LC(TAB))  &kp LC(W)            &none
 &none  &none  &none  &none   &none                   &kp LA(D)      &kp LA(LEFT_ARROW)   &kp LC(TAB)      &kp LA(RIGHT_ARROW)  &none
@@ -327,27 +338,6 @@
 &none  &none  &none  &trans  &trans  &trans  &trans  &trans                                                                    &none
             >;
         };
-
-        Navigation_FancyZones {
-            label = "NAV2";
-            bindings = <
-&mt LG(LC(F4)) LA(F4)          &mt LG(LC(LA(NUMBER_1))) LG(LC(LA(NUMBER_2)))  &kp LG(UP_ARROW)  &mt LG(LC(LA(N0))) LG(LC(LA(NUMBER_3)))  &mt LC(LG(D)) LC(N)                              &kp C_VOLUME_UP           &kp HOME       &kp UP_ARROW   &kp END        &kp PG_UP
-&mt LG(LC(LEFT)) LG(LS(LEFT))  &Macro_FancyZones_MoveLeft                     &kp LG(DOWN)      &Macro_FancyZones_MoveRight              &mt LG(LC(RIGHT)) LG(LS(RIGHT))                  &mt C_MUTE C_VOLUME_DOWN  &kp LEFT       &kp DOWN       &kp RIGHT      &kp PG_DN
-&none                          &kp LG(TAB)                                    &kp LC(LA(TAB))   &mo 8                                    &kp LG(Z)                                        &TD_Media                 &kp LG(LA(K))  &kp LC(LS(O))  &kp LG(LS(S))  &none
-&none                          &none                                          &none             &trans                                   &trans                           &trans  &trans  &trans                                                                 &none
-            >;
-        };
-
-        Navigation_AutoHotKey {
-            label = "NAV_AHK";
-            bindings = <
-&mt LG(LC(F4)) LA(F4)          &kp LG(LA(LC(F2)))                 &kp LG(DOWN)                       &kp LG(UP_ARROW)    &mt LC(LG(D)) LC(N)                              &kp C_VOLUME_UP           &kp HOME       &kp UP_ARROW   &kp END        &kp PG_UP
-&mt LG(LC(LEFT)) LG(LS(LEFT))  &mt LG(LA(LC(F1))) LA(LC(LG(F3)))  &mt LG(LA(LC(F7))) LA(LC(LG(F8)))  &kp LG(LA(LC(F9)))  &mt LG(LC(RIGHT)) LG(LS(RIGHT))                  &mt C_MUTE C_VOLUME_DOWN  &kp LEFT       &kp DOWN       &kp RIGHT      &kp PG_DN
-&none                          &kp LG(LA(LC(F4)))                 &mt LG(TAB) LC(LA(TAB))            &mo 8               &kp LG(Z)                                        &TD_Media                 &kp LG(LA(K))  &kp LC(LS(O))  &kp LG(LS(S))  &none
-&none                          &none                              &none                              &trans              &trans                           &trans  &trans  &trans                                                                 &none
-            >;
-        };
-    };
 
     conditional_layers {
         compatible = "zmk,conditional-layers";
