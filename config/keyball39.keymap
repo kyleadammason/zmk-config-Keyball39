@@ -132,7 +132,7 @@
         HT_min_res: HT_min_res {
             compatible = "zmk,behavior-hold-tap";
             label = "HT_MIN_RES";
-            bindings = <&Minimize>, <&Restore>;
+            bindings = <&minimize>, <&restore>;
             #binding-cells = <0>;
             tapping-term-ms = <200>;
             flavor = "tap-preferred";
