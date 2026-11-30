@@ -129,6 +129,15 @@
             bindings = <&kp LC(LA(TAB))>, <&kp TAB>, <&kp ENTER>;
         };
 
+        HT_min_res: HT_min_res {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HT_MIN_RES";
+            bindings = <&Minimize>, <&Restore>;
+            #binding-cells = <0>;
+            tapping-term-ms = <200>;
+            flavor = "tap-preferred";
+        };
+
     };
 
     macros {
@@ -261,10 +270,10 @@
         navigation_layer {
             label = "NAV";
             bindings = <
-&mt LG(LC(F4)) LA(F4)          &mt Minimize Restore    &kp LG(LA(UP_ARROW))  &Maximize         &mt LC(LG(D)) LC(N)                              &kp C_VOLUME_UP           &kp HOME       &kp UP_ARROW   &kp END        &kp PG_UP
-&mt LG(LC(LEFT)) LG(LS(LEFT))  &kp LG(LEFT)            &kp LG(LA(DOWN))      &kp LG(RIGHT)     &mt LG(LC(RIGHT)) LG(LS(RIGHT))                  &mt C_MUTE C_VOLUME_DOWN  &kp LEFT       &kp DOWN       &kp RIGHT      &kp PG_DN
-&none                          &kp LG(TAB)             &swapper              &mo 8             &kp LG(Z)                                        &TD_Media                 &kp LG(LA(K))  &kp LC(LS(O))  &kp LG(LS(S))  &none
-&trans                         &none                   &none                 &trans            &trans                           &trans  &trans  &trans                                                                 &none
+&mt LG(LC(F4)) LA(F4)          &HT_min_res    &kp LG(LA(UP_ARROW))  &Maximize         &mt LC(LG(D)) LC(N)                              &kp C_VOLUME_UP           &kp HOME       &kp UP_ARROW   &kp END        &kp PG_UP
+&mt LG(LC(LEFT)) LG(LS(LEFT))  &kp LG(LEFT)   &kp LG(LA(DOWN))      &kp LG(RIGHT)     &mt LG(LC(RIGHT)) LG(LS(RIGHT))                  &mt C_MUTE C_VOLUME_DOWN  &kp LEFT       &kp DOWN       &kp RIGHT      &kp PG_DN
+&none                          &kp LG(TAB)    &swapper              &mo 8             &kp LG(Z)                                        &TD_Media                 &kp LG(LA(K))  &kp LC(LS(O))  &kp LG(LS(S))  &none
+&trans                         &none          &none                 &trans            &trans                           &trans  &trans  &trans                                                                 &none
             >;
         };
 
