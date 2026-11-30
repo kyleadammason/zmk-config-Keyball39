@@ -5,6 +5,7 @@
 #define MOUSE       4
 #define SCROLL      5
 #define SNIPE       6
+#define WEB         8
 
 #include <behaviors/mouse_keys.dtsi>
 #include <dt-bindings/zmk/mouse.h>
@@ -216,24 +217,6 @@
             bindings = <&kp LC(BACKSPACE)>;
             key-positions = <17 18>;
         };
-
-        combo_vertical_top23rds {
-            bindings = <&kp LA(LC(LG(F5)))>;
-            key-positions = <1 11>;
-            layers = <10>;
-        };
-
-        combo_vertical_bottom23rds {
-            bindings = <&kp LC(LA(LG(F6)))>;
-            key-positions = <11 21>;
-            layers = <10>;
-        };
-
-        combo_horizontal_full {
-            bindings = <&kp LA(LC(LG(F7)))>;
-            key-positions = <13 12>;
-            layers = <10>;
-        };
     };
 
     keymap {
@@ -252,10 +235,10 @@
         symbol_number_layer {
             label = "SYM_NUM";
             bindings = <
-&mt TILDE GRAVE         &kp PIPE        &mt GREATER_THAN LESS_THAN    &mt RBRC LBRC    &kp LS(LA(LC(C)))        &kp ASTERISK           &mt LS(NUMBER_7) NUMBER_7  &mt LS(NUMBER_8) NUMBER_8  &mt LS(NUMBER_9) NUMBER_9  &mt UNDER MINUS
-&sk LEFT_SHIFT          &sk LEFT_ALT    &sk LEFT_GUI                  &sk RCTRL        &kp DOLLAR               &kp PERIOD             &mt LS(NUMBER_4) NUMBER_4  &mt LS(NUMBER_5) NUMBER_5  &mt LS(NUMBER_6) NUMBER_6  &mt LS(NUMBER_0) NUMBER_0
-&kp LA(LC(LS(LGUI)))    &none           &mt RBKT LBKT                 &mt RPAR LPAR    &kp EQUAL                &mt BACKSLASH SLASH    &mt LS(NUMBER_1) NUMBER_1  &mt LS(NUMBER_2) NUMBER_2  &mt LS(NUMBER_3) NUMBER_3  &kp PLUS
-&trans                  &none           &none                         &trans           &trans     &trans        &trans                 &trans                                                                           &none
+&HT_long_hold TILDE GRAVE    &kp PIPE        &HT_long_hold GREATER_THAN LESS_THAN    &HT_long_hold RBRC LBRC    &kp LS(LA(LC(C)))        &kp ASTERISK                     &HT_long_hold LS(NUMBER_7) NUMBER_7  &HT_long_hold LS(NUMBER_8) NUMBER_8  &HT_long_hold LS(NUMBER_9) NUMBER_9  &HT_long_hold UNDER MINUS
+&sk LEFT_SHIFT               &sk LEFT_ALT    &sk LEFT_GUI                            &sk RCTRL                  &kp DOLLAR               &kp PERIOD                       &HT_long_hold LS(NUMBER_4) NUMBER_4  &HT_long_hold LS(NUMBER_5) NUMBER_5  &HT_long_hold LS(NUMBER_6) NUMBER_6  &HT_long_hold LS(NUMBER_0) NUMBER_0
+&kp LA(LC(LS(LGUI)))         &none           &HT_long_hold RBKT LBKT                 &HT_long_hold RPAR LPAR    &kp EQUAL                &HT_long_hold BACKSLASH SLASH    &HT_long_hold LS(NUMBER_1) NUMBER_1  &HT_long_hold LS(NUMBER_2) NUMBER_2  &HT_long_hold LS(NUMBER_3) NUMBER_3  &kp PLUS
+&trans                       &none           &none                                   &trans                     &trans     &trans        &trans                           &trans                                                                                                         &none
             >;
         };
 
