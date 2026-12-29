@@ -255,7 +255,7 @@ macros {
 &HT_long_hold TILDE GRAVE    &kp PIPE        &HT_long_hold GREATER_THAN LESS_THAN    &HT_long_hold RBRC LBRC    &kp LS(LA(LC(C)))        &kp ASTERISK                     &HT_long_hold LS(NUMBER_7) NUMBER_7  &HT_long_hold LS(NUMBER_8) NUMBER_8  &HT_long_hold LS(NUMBER_9) NUMBER_9  &HT_long_hold UNDER MINUS
 &sk LEFT_SHIFT               &sk LEFT_ALT    &sk LEFT_GUI                            &sk RCTRL                  &kp DOLLAR               &kp PERIOD                       &HT_long_hold LS(NUMBER_4) NUMBER_4  &HT_long_hold LS(NUMBER_5) NUMBER_5  &HT_long_hold LS(NUMBER_6) NUMBER_6  &HT_long_hold LS(NUMBER_0) NUMBER_0
 &kp LA(LC(LS(LGUI)))         &none           &HT_long_hold RBKT LBKT                 &HT_long_hold RPAR LPAR    &kp EQUAL                &HT_long_hold BACKSLASH SLASH    &HT_long_hold LS(NUMBER_1) NUMBER_1  &HT_long_hold LS(NUMBER_2) NUMBER_2  &HT_long_hold LS(NUMBER_3) NUMBER_3  &kp PLUS
-&trans                       &none           &none                                   &trans                     &trans     &trans        &trans                           &trans                                                                                                         &none
+&trans                       &none           &none                                   &trans                     &trans     &trans        &trans                           &trans                                                                                                         &trans
             >;
         };
 
@@ -265,7 +265,7 @@ macros {
 &none           &none         &none         &none                   &kp LS(LA(LC(C)))                  &kp ASTERISK  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp MINUS
 &sk LEFT_SHIFT  &sk LEFT_ALT  &sk LEFT_GUI  &sk RCTRL               &kp DOLLAR                         &kp PERIOD    &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp NUMBER_0
 &none           &none         &none         &sk LA(LC(LEFT_SHIFT))  &kp EQUAL                          &kp SLASH     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp PLUS
-&trans          &none         &none         &trans                  &trans             &trans  &trans  &trans                                                  &none
+&trans          &none         &none         &trans                  &trans             &trans  &trans  &trans                                                  &trans
             >;
         };
 
@@ -275,7 +275,7 @@ macros {
 &none        &kp TILDE  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &none                       &kp ASTERISK   &kp LESS_THAN   &kp GREATER_THAN  &kp PIPE       &kp MINUS
 &kp PERCENT  &kp AT     &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp DOLLAR                  &kp PERIOD  &kp LEFT_BRACE  &kp RIGHT_BRACE   &kp AMPERSAND  &kp HASH
 &none        &none      &kp GRAVE             &kp UNDER              &kp EQUAL                   &kp SLASH   &none           &none             &none          &kp PLUS
-&trans       &none      &none                 &trans                 &trans      &trans  &trans  &trans                                                       &none
+&trans       &none      &none                 &trans                 &trans      &trans  &trans  &trans                                                       &trans
             >;
         };
 
@@ -285,7 +285,7 @@ macros {
 &mt LG(LC(F4)) LA(F4)          &kp LG(DOWN)   &kp LG(LA(UP_ARROW))  &kp LG(UP)        &mt LC(LG(D)) LC(N)                              &kp C_VOLUME_UP           &kp HOME       &kp UP_ARROW   &kp END        &kp PG_UP
 &mt LG(LC(LEFT)) LG(LS(LEFT))  &kp LG(LEFT)   &kp LG(LA(DOWN))      &kp LG(RIGHT)     &mt LG(LC(RIGHT)) LG(LS(RIGHT))                  &mt C_MUTE C_VOLUME_DOWN  &kp LEFT       &kp DOWN       &kp RIGHT      &kp PG_DN
 &none                          &none          &kp LG(TAB)           &swapper          &kp LG(Z)                                        &TD_Media                 &kp LG(LA(K))  &kp LC(LS(O))  &kp LG(LS(S))  &none
-&trans                         &none          &none                 &trans            &trans                           &trans  &trans  &trans                                                                 &none
+&trans                         &none          &none                 &trans            &trans                           &trans  &trans  &trans                                                                 &trans
             >;
         };
 
@@ -295,7 +295,7 @@ macros {
 &none            &none            &HoldZoom        &kp LG(TAB)  &none                      &none      &kp LG(TAB)  &HoldZoom        &none                    &none
 &none            &mkp RCLK        &MT_MOvsTOG 6 6  &mkp LCLK    &mkp MCLK                  &mkp MCLK  &mkp LCLK    &MT_MOvsTOG 6 6  &mkp RCLK                &none
 &kp LC(Z)        &kp LC(X)        &kp LC(C)        &kp LC(V)    &kp LC(Y)                  &none      &mkp MB4     &mkp MB5         &MT_MOvsTOG SNIPE SNIPE  &none
-&trans           &none            &none            &trans       &trans     &trans  &trans  &trans                                                            &none
+&trans           &none            &none            &trans       &trans     &trans  &trans  &trans                                                            &trans
             >;
         };
 
