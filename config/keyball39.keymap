@@ -85,18 +85,11 @@ macros {
                 <&macro_release>,
                 <&kp F24>;
         };
-        snap_options: snap_options {
+        snap_shortcut: snap_shortcut {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            wait-ms = <30>;
-            tap-ms = <30>;
-            bindings
-                = <&macro_press &kp LGUI>
-                , <&macro_tap &kp Z>
-                , <&macro_release &kp LGUI>
-                , <&macro_tap &sl 1>; // <-- Triggers sticky Layer 1
+            bindings = <&macro_press &kp LGUI>, <&macro_tap &kp Z>, <&macro_release &kp LGUI>;
         };
-
     };    
 
     // custom shift using mod-morph 
@@ -204,7 +197,13 @@ macros {
             tapping-term-ms = <200>;
             flavor = "tap-preferred";
         };
-
+        snap_layer_tap: snap_layer_tap {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <200>;
+            bindings = <&mo>, <&snap_shortcut>;
+};
     };
 
     combos {
@@ -296,7 +295,7 @@ macros {
             bindings = <
 &mt LG(LC(F4)) LA(F4)          &kp LG(DOWN)   &kp LG(LA(UP_ARROW))  &kp LG(UP)        &mt LC(LG(D)) LC(N)                              &kp C_VOLUME_UP           &kp HOME       &kp UP_ARROW   &kp END        &kp PG_UP
 &mt LG(LC(LEFT)) LG(LS(LEFT))  &kp LG(LEFT)   &kp LG(LA(DOWN))      &kp LG(RIGHT)     &mt LG(LC(RIGHT)) LG(LS(RIGHT))                  &mt C_MUTE C_VOLUME_DOWN  &kp LEFT       &kp DOWN       &kp RIGHT      &kp PG_DN
-&none                          &none          &kp LG(TAB)           &swapper          &snap_options                                    &TD_Media                 &kp LG(LA(K))  &kp LC(LS(O))  &kp LG(LS(S))  &none
+&none                          &none          &kp LG(TAB)           &swapper          &snap_layer_tap 1 0                              &TD_Media                 &kp LG(LA(K))  &kp LC(LS(O))  &kp LG(LS(S))  &none
 &trans                         &none          &none                 &trans            &trans                           &trans  &trans  &trans                                                                 &trans
             >;
         };
