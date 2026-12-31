@@ -292,7 +292,7 @@ macros {
         symbol_layer {
             label = "SYM";
             bindings = <
-&none        &kp TILDE  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &none                       &kp ASTERISK   &kp LESS_THAN   &kp GREATER_THAN  &kp PIPE       &kp MINUS
+&none        &kp TILDE  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &none                       &kp ASTERISK   &kp LESS_THAN   &kp GREATER_THAN  &kp PIPE    &kp MINUS
 &kp PERCENT  &kp AT     &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp DOLLAR                  &kp PERIOD  &kp LEFT_BRACE  &kp RIGHT_BRACE   &kp AMPERSAND  &kp HASH
 &none        &none      &kp GRAVE             &kp UNDER              &kp EQUAL                   &kp SLASH   &none           &none             &none          &kp PLUS
 &trans       &none      &none                 &trans                 &trans      &trans  &trans  &trans                                                       &trans
@@ -302,8 +302,8 @@ macros {
         navigation_layer {
             label = "NAV";
             bindings = <
-&mt LG(LC(F4)) LA(F4)            &kp LG(DOWN)   &kp LG(LA(UP_ARROW))  &kp LG(UP_ARROW)  &mt LC(LG(D)) LC(N)                              &kp C_VOLUME_UP           &kp HOME       &kp UP_ARROW   &kp END        &kp PG_UP
-&mt LG(LnnC(LEFT)) LG(LS(LEFT))  &kp LG(LEFT)   &kp LG(LA(DOWN))      &kp LG(RIGHT)     &mt LG(LC(RIGHT)) LG(LS(RIGHT))                  &mt C_MUTE C_VOLUME_DOWN  &kp LEFT       &kp DOWN       &kp RIGHT      &kp PG_DN
+&mt LG(LC(F4)) LA(F4)            &kp LG(DOWN)   &kp LG(LA(UP_ARROW))  &maximize         &mt LC(LG(D)) LC(N)                              &kp C_VOLUME_UP           &kp HOME       &kp UP_ARROW   &kp END        &kp PG_UP
+&mt LG(LC(LEFT)) LG(LS(LEFT))    &kp LG(LEFT)   &kp LG(LA(DOWN))      &kp LG(RIGHT)     &mt LG(LC(RIGHT)) LG(LS(RIGHT))                  &mt C_MUTE C_VOLUME_DOWN  &kp LEFT       &kp DOWN       &kp RIGHT      &kp PG_DN
 &none                            &snap_hold     &kp LG(TAB)           &swapper          &none                                            &TD_Media                 &kp LG(LA(K))  &kp LC(LS(O))  &kp LG(LS(S))  &none
 &trans                           &none          &none                 &trans            &trans                           &trans  &trans  &trans                                                                 &trans
             >;
