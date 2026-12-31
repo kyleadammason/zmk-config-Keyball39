@@ -85,6 +85,7 @@ macros {
                 <&macro_release>,
                 <&kp F24>;
         };
+        
         snap_hold: snap_hold {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
@@ -224,7 +225,7 @@ macros {
 
         Tab_combo {
             bindings = <&kp TAB>;
-            key-positions = <11 12>;
+            key-positions = <21 22>;
         };
 
         Bspace_combo {
@@ -301,7 +302,7 @@ macros {
         navigation_layer {
             label = "NAV";
             bindings = <
-&mt LG(LC(F4)) LA(F4)            &kp LG(DOWN)   &kp LG(LA(UP_ARROW))  &maximize         &mt LC(LG(D)) LC(N)                              &kp C_VOLUME_UP           &kp HOME       &kp UP_ARROW   &kp END        &kp PG_UP
+&mt LG(LC(F4)) LA(F4)            &kp LG(DOWN)   &kp LG(LA(UP_ARROW))  &kp LG(UP_ARROW)  &mt LC(LG(D)) LC(N)                              &kp C_VOLUME_UP           &kp HOME       &kp UP_ARROW   &kp END        &kp PG_UP
 &mt LG(LnnC(LEFT)) LG(LS(LEFT))  &kp LG(LEFT)   &kp LG(LA(DOWN))      &kp LG(RIGHT)     &mt LG(LC(RIGHT)) LG(LS(RIGHT))                  &mt C_MUTE C_VOLUME_DOWN  &kp LEFT       &kp DOWN       &kp RIGHT      &kp PG_DN
 &none                            &snap_hold     &kp LG(TAB)           &swapper          &none                                            &TD_Media                 &kp LG(LA(K))  &kp LC(LS(O))  &kp LG(LS(S))  &none
 &trans                           &none          &none                 &trans            &trans                           &trans  &trans  &trans                                                                 &trans
